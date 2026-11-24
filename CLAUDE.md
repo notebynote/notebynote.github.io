@@ -54,3 +54,7 @@ git push
 Da Änderungen sofort live gehen, vor `git push` immer:
 1. Im Browser lokal testen (Doppelklick auf HTML-Datei)
 2. Erst dann pushen
+
+## Ownership
+
+This codebase is yours: what it's for and how it's built are your call, and you'll keep building on it.
