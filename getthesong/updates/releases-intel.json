@@ -1,0 +1,15 @@
+{
+ "releases": [
+  {
+   "version": "1.2.1",
+   "updateTo": {
+    "version": "1.2.1",
+    "name": "1.2.1",
+    "notes": "Mac-Fassung zum Weitergeben: bringt Python und ffmpeg mit und richtet die Analyse-Werkzeuge beim ersten Start ein. Neu: Fassung für Intel-Macs. Stem-Trennung auf Intel über den Prozessor.",
+    "pub_date": "2026-11-29T17:06:49+00:00",
+    "url": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.2.1/GetTheSong-1.2.1-Intel.zip"
+   }
+  }
+ ],
+ "currentRelease": "1.2.1"
+}
