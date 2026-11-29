@@ -33,10 +33,10 @@
  ],
  "currentRelease": "1.2.1",
  "linux": {
-  "version": "1.1.0",
-  "notes": "Erste Linux-Fassung (Ubuntu): .deb und AppImage. Analyse-Werkzeuge werden beim ersten Start eingerichtet.",
+  "version": "1.2.1",
+  "notes": "Linux 1.2.1: Analyse-Werkzeuge mit festen, geprüften Versionen (torch 2.8.0, Demucs 4.0.1); Update-Prüfung liest den richtigen Feed.",
   "url": "https://haakemusic.com/getthesong/download-linux",
-  "file": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.1.0/GetTheSong-1.1.0-amd64.deb",
-  "pub_date": "2026-11-29T14:53:19+00:00"
+  "file": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.2.1/GetTheSong-1.2.1-amd64.deb",
+  "pub_date": "2026-11-29T18:19:20+00:00"
  }
 }
