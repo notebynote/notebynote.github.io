@@ -9,9 +9,19 @@
     "pub_date": "2026-11-28T21:13:30+00:00",
     "url": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.1.0/GetTheSong-1.1.0.zip"
    }
+  },
+  {
+   "version": "1.2.0",
+   "updateTo": {
+    "version": "1.2.0",
+    "name": "1.2.0",
+    "notes": "Neu: Knopf „Browser“ in der oberen Leiste; Stems nur noch mit Demucs (schneller); Vorbereitung für die Linux-Fassung.",
+    "pub_date": "2026-11-29T15:03:18+00:00",
+    "url": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.2.0/GetTheSong-1.2.0.zip"
+   }
   }
  ],
- "currentRelease": "1.1.0",
+ "currentRelease": "1.2.0",
  "linux": {
   "version": "1.1.0",
   "notes": "Erste Linux-Fassung (Ubuntu): .deb und AppImage. Analyse-Werkzeuge werden beim ersten Start eingerichtet.",
