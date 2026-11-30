@@ -9,7 +9,17 @@
     "pub_date": "2026-11-29T17:06:49+00:00",
     "url": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.2.1/GetTheSong-1.2.1-Intel.zip"
    }
+  },
+  {
+   "version": "1.2.2",
+   "updateTo": {
+    "version": "1.2.2",
+    "name": "1.2.2",
+    "notes": "Akkorde je Schlag mit Chorus-Mittelung; Schläge, Tempo und Takt-Einsen deutlich genauer; Tonart aus den Akkorden; Taktart 1/4 im Doppelklick-Menü; Mixer breiter; Werkzeuge ohne Video in der unteren Hälfte",
+    "pub_date": "2026-11-30T20:15:29+00:00",
+    "url": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.2.2/GetTheSong-1.2.2-Intel.zip"
+   }
   }
  ],
- "currentRelease": "1.2.1"
+ "currentRelease": "1.2.2"
 }
