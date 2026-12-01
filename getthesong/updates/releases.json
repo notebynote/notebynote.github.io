@@ -54,9 +54,9 @@
  "currentRelease": "1.2.3",
  "linux": {
   "version": "1.2.3",
-  "notes": "Linux 1.2.3: eigenes Python im Paket (läuft auch unter Ubuntu 26.04), App-Symbol in der Übersicht; dazu alles aus Mac 1.2.2 und 1.2.3",
+  "notes": "AppImage ohne libfuse2, EQ-Bereiche, Akkordeingabe mit Loop, Playlist-Gruppen",
   "url": "https://haakemusic.com/getthesong/download-linux",
   "file": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.2.3/GetTheSong-1.2.3-amd64.deb",
-  "pub_date": "2026-12-01T12:07:56+00:00"
+  "pub_date": "2026-12-01T21:38:58+00:00"
  }
 }
