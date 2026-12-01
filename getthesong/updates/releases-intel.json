@@ -29,7 +29,17 @@
     "pub_date": "2026-12-01T11:31:14+00:00",
     "url": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.2.3/GetTheSong-1.2.3-Intel.zip"
    }
+  },
+  {
+   "version": "1.2.4",
+   "updateTo": {
+    "version": "1.2.4",
+    "name": "1.2.4",
+    "notes": "Playlist mit eigenen Gruppen (Klick klappt, Stift benennt um), Import/Export als M3U, Rechtsklick-Menü (Dateien hinzufügen, sortieren, löschen) · Dialoge merken sich den zuletzt benutzten Ordner · EQ: Bereich stumm schalten · Akkordeingabe: Akkorde im Loop entfernen",
+    "pub_date": "2026-12-01T22:08:06+00:00",
+    "url": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.2.4/GetTheSong-1.2.4-Intel.zip"
+   }
   }
  ],
- "currentRelease": "1.2.3"
+ "currentRelease": "1.2.4"
 }
