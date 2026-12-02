@@ -78,5 +78,12 @@
   "url": "https://haakemusic.com/getthesong/download-linux",
   "file": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.2.5/GetTheSong-1.2.5-amd64.deb",
   "pub_date": "2026-12-01T22:31:09+00:00"
+ },
+ "windows": {
+  "version": "1.2.5",
+  "notes": "Menü GetTheSong › „Was ist neu …“ zeigt, was sich in den letzten Versionen geändert hat · Windows: Videos (MKV, AVI, WMV …) laden wieder, die Umwandlung blieb hängen",
+  "url": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.2.5/GetTheSong-1.2.5-Setup.exe",
+  "file": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.2.5/GetTheSong-1.2.5-Setup.exe",
+  "pub_date": "2026-12-02T14:39:28+00:00"
  }
 }
