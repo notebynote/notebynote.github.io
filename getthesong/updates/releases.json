@@ -90,10 +90,10 @@
   "pub_date": "2026-12-01T22:31:09+00:00"
  },
  "windows": {
-  "version": "1.2.5",
-  "notes": "Menü GetTheSong › „Was ist neu …“ zeigt, was sich in den letzten Versionen geändert hat · Windows: Videos (MKV, AVI, WMV …) laden wieder, die Umwandlung blieb hängen",
-  "url": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.2.5/GetTheSong-1.2.5-Setup.exe",
-  "file": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.2.5/GetTheSong-1.2.5-Setup.exe",
-  "pub_date": "2026-12-02T14:39:28+00:00"
+  "version": "1.2.7",
+  "notes": "Loops verwalten: Jeder Loop kommt mit Namen in eine Liste neben den Markern; ein Klick auf die Loop-Anzeige wählt einen Loop · Loops als Balken über der Wellenform; Marker und Loops dort anklicken und mit Entf löschen · Farben: Hell, Dunkel und sieben Farbthemen, im Projekt gespeichert · Speichern-Knopf oben in der Leiste · Regler: Doppelklick setzt zurück, Ziehen über einen Wert ändert ihn · Mixer: Kanäle markieren und gemeinsam regeln; Stems auf- und zuklappen neben „Mixer & Stems“ · Pegel wie in einer DAW: Balken zeigt die Lautheit, Strich die Spitze, feste Farbzonen · Neue Tasten: Mixer X, Akkorde C, Eingang I, Vorzähler Z, Loop-Start U, Akkordsprung G und H · Trim: Knopf „Loop“ setzt den Trim auf den Loop",
+  "url": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.2.7/GetTheSong-1.2.7-Setup.exe",
+  "file": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.2.7/GetTheSong-1.2.7-Setup.exe",
+  "pub_date": "2026-12-02T20:09:43+00:00"
  }
 }
