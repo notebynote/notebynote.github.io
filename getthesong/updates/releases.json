@@ -93,11 +93,11 @@
  ],
  "currentRelease": "1.2.8",
  "linux": {
-  "version": "1.2.7",
-  "notes": "Loops verwalten: Jeder Loop kommt mit Namen in eine Liste neben den Markern; ein Klick auf die Loop-Anzeige wählt einen Loop · Loops als Balken über der Wellenform; Marker und Loops dort anklicken und mit Entf löschen · Farben: Hell, Dunkel und sieben Farbthemen, im Projekt gespeichert · Speichern-Knopf oben in der Leiste · Regler: Doppelklick setzt zurück, Ziehen über einen Wert ändert ihn · Mixer: Kanäle markieren und gemeinsam regeln; Stems auf- und zuklappen neben „Mixer & Stems“ · Pegel wie in einer DAW: Balken zeigt die Lautheit, Strich die Spitze, feste Farbzonen · Neue Tasten: Mixer X, Akkorde C, Eingang I, Vorzähler Z, Loop-Start U, Akkordsprung G und H · Trim: Knopf „Loop“ setzt den Trim auf den Loop",
+  "version": "1.2.8",
+  "notes": "Oberfläche auf Englisch: Die Flagge oben rechts schaltet die Sprache um · Video loslösen: Der Knopf oben rechts im Video öffnet es in einem eigenen Fenster, z. B. für einen zweiten Monitor · Neue Akkorderkennung „Schlag-Netz“ zum Zuschalten im Reiter „Akkorde“: erkennt Vierklänge und Line Clichés genauer, vor allem bei Jazz · Stems neu trennen, exportieren und löschen; Export mit wählbarer Abtastrate und Bittiefe (Einstellungen) · Akkordtabelle: Tonart-Box aufklappbar, Standard „Alle Takte“, Fortschritt im Takt besser sichtbar · Kopfzeile, Transport und Werkzeugleiste passen sich der Fensterbreite an; die Wellenform bleibt mindestens 150 Pixel hoch · Marker- und Loop-Liste: Doppelklick auf die Zeit spielt ab dort · Aus dem Browser geladene Videos heißen nur noch nach dem Titel, ohne Kennung in eckigen Klammern · Startbild beim Öffnen; Tipp zur Fenstergröße beim ersten Start\n\nEN: English interface: the flag at the top right switches the language · Detach video: the button at the top right of the video opens it in its own window, e.g. for a second monitor · New chord detection “beat network”, optional in the “Chords” tab: detects seventh chords and line clichés more accurately, especially in jazz · Separate, export and delete stems again; export with selectable sample rate and bit depth (settings) · Chord table: key box can be expanded, default “All bars”, progress within the bar is easier to see · Header, transport and toolbar adapt to the window width; the waveform stays at least 150 pixels high · Marker and loop list: double-click on the time plays from there · Videos loaded from the browser are named by their title only, without the ID in square brackets · Splash screen on opening; tip on window size at first start",
   "url": "https://haakemusic.com/getthesong/download-linux",
-  "file": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.2.7/GetTheSong-1.2.7-amd64.deb",
-  "pub_date": "2026-12-02T21:34:56+00:00"
+  "file": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.2.8/GetTheSong-1.2.8-amd64.deb",
+  "pub_date": "2026-12-04T14:30:01+00:00"
  },
  "windows": {
   "version": "1.2.7",
