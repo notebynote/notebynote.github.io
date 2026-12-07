@@ -89,7 +89,17 @@
     "pub_date": "2026-12-06T20:38:18+00:00",
     "url": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.3.1/GetTheSong-1.3.1-Intel.zip"
    }
+  },
+  {
+   "version": "1.3.2",
+   "updateTo": {
+    "version": "1.3.2",
+    "name": "1.3.2",
+    "notes": "Intel-Macs: NeuralNote rechnet jetzt über den Prozessor – behebt „Transkription: internal error“ bei Audio to MIDI (dauert länger als auf Macs mit Apple-Chip) · Audio to MIDI: nach dem Laden des Modells sofort „Erkenne Noten …“; Fehlermeldungen nennen den Grund · Jetzt auch am Mac: MIDI-Datei mit Takten und Tempo des Songs, Prüfung vor dem Laden eines NeuralNote-Modells, Metronom mit 1, 1 + 3, 2 + 4 oder allen Schlägen (Rechtsklick auf „Klick“) · Einrichtung erneut starten lädt nur noch, was fehlt oder nicht mehr läuft\n\nEN: Intel Macs: NeuralNote now runs on the processor – fixes “Transcription: internal error” in Audio to MIDI (slower than on Macs with Apple chips) · Audio to MIDI: “Detecting notes …” right after the model has loaded; error messages give the reason · Now on the Mac too: MIDI file with the song’s bars and tempo, checks before downloading a NeuralNote model, metronome on 1, 1 + 3, 2 + 4 or all beats (right-click “Click”) · Running the setup again only downloads what is missing or no longer works",
+    "pub_date": "2026-12-07T14:10:36+00:00",
+    "url": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.3.2/GetTheSong-1.3.2-Intel.zip"
+   }
   }
  ],
- "currentRelease": "1.3.1"
+ "currentRelease": "1.3.2"
 }
