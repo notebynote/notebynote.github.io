@@ -119,7 +119,17 @@
     "pub_date": "2026-12-14T18:39:46+00:00",
     "url": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.4.0/GetTheSong-1.4.0-Intel.zip"
    }
+  },
+  {
+   "version": "1.4.1",
+   "updateTo": {
+    "version": "1.4.1",
+    "name": "1.4.1",
+    "notes": "Farben: Hell und Dunkel merken sich je einen eigenen Farbton. Neu im Farbregler ist ein Helligkeitsregler: oben heller, unten dunkler, Doppelklick = Standard. Auch die Helligkeit gilt je Modus und wird mit dem Projekt gespeichert · Werkzeug-Reiter: Ist ein Werkzeug in Benutzung oder liegt dort ein Ergebnis vor (z. B. Stems getrennt, Akkorde erkannt, MIDI-Noten erzeugt, Loop an), leuchtet sein Kürzel-Buchstabe in der Akzentfarbe des Farbthemas. Der Tooltip nennt den Grund · Ducking und Mixer arbeiten zusammen: Original und Stems schließen sich beim Ducking aus. Eine im Mixer stumme Spur wird nicht abgesenkt; wählst du sie fürs Ducking, wird sie hörbar · Das Ducking-Fenster am Kanalzug lässt sich am Griff oben verschieben. GetTheSong merkt sich die Stelle je Song · Das Menü (Knopf mit drei Strichen) sitzt jetzt oben links vor der Playlist · Bug Fixes\n\nEN: Colors: Light and Dark each remember their own color. New in the color slider: a brightness slider (up = brighter, down = darker, double-click = default). Brightness is also kept per mode and saved with the project · Tool tabs: When a tool is in use or holds a result (e.g. stems separated, chords detected, MIDI notes created, loop on), its shortcut letter lights up in the accent color of the color theme. The tooltip names the reason · Ducking and mixer work together: Original and stems exclude each other for ducking. A track muted in the mixer is not ducked; selecting it for ducking makes it audible · The ducking window at the channel strip can be moved by the handle at the top. GetTheSong remembers its position per song · The menu (button with three lines) now sits at the top left, before the playlist · Bug fixes",
+    "pub_date": "2026-12-15T20:02:31+00:00",
+    "url": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.4.1/GetTheSong-1.4.1-Intel.zip"
+   }
   }
  ],
- "currentRelease": "1.4.0"
+ "currentRelease": "1.4.1"
 }
