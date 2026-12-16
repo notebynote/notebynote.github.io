@@ -129,7 +129,17 @@
     "pub_date": "2026-12-15T20:02:31+00:00",
     "url": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.4.1/GetTheSong-1.4.1-Intel.zip"
    }
+  },
+  {
+   "version": "1.4.2",
+   "updateTo": {
+    "version": "1.4.2",
+    "name": "1.4.2",
+    "notes": "Bug Fixes\n\nEN: Bug fixes",
+    "pub_date": "2026-12-16T19:53:30+00:00",
+    "url": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.4.2/GetTheSong-1.4.2-Intel.zip"
+   }
   }
  ],
- "currentRelease": "1.4.1"
+ "currentRelease": "1.4.2"
 }
