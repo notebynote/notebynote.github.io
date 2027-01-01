@@ -169,9 +169,19 @@
     "pub_date": "2026-12-23T18:40:44+00:00",
     "url": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.6.0/GetTheSong-1.6.0.zip"
    }
+  },
+  {
+   "version": "1.6.3",
+   "updateTo": {
+    "version": "1.6.3",
+    "name": "1.6.3",
+    "notes": "Windows mit AMD-Grafik: Videos berechnet jetzt der Prozessor. Auf einem Testrechner hängte sich die Grafikeinheit beim Abspielen und Wechseln von Videos auf · Behoben: Nach einem Aussetzer der Grafik blieb die Wellenform leer oder zeigte weiße Flächen, und das Video blieb stehen. Jetzt zeichnet GetTheSong die Wellenform neu und lädt das Video von selbst wieder · Behoben: Ein Video, das wegen eines Aussetzers der Grafik nicht gleich lud, wurde unnötig umgewandelt und lastete den Prozessor aus. Jetzt versucht GetTheSong es zuerst ein zweites Mal\n\nEN: Windows with AMD graphics: videos are now decoded by the processor. On a test computer the graphics unit froze while playing and switching videos · Fixed: After a graphics dropout the waveform stayed empty or showed white areas, and the video stopped. GetTheSong now redraws the waveform and reloads the video by itself · Fixed: A video that did not load right away because of a graphics dropout was converted unnecessarily, putting a heavy load on the processor. GetTheSong now tries a second time first",
+    "pub_date": "2027-01-01T13:26:21+00:00",
+    "url": "https://github.com/notebynote/notebynote.github.io/releases/download/getthesong-v1.6.3/GetTheSong-1.6.3.zip"
+   }
   }
  ],
- "currentRelease": "1.6.0",
+ "currentRelease": "1.6.3",
  "linux": {
   "version": "1.6.3",
   "notes": "Windows mit AMD-Grafik: Videos berechnet jetzt der Prozessor. Auf einem Testrechner hängte sich die Grafikeinheit beim Abspielen und Wechseln von Videos auf · Behoben: Nach einem Aussetzer der Grafik blieb die Wellenform leer oder zeigte weiße Flächen, und das Video blieb stehen. Jetzt zeichnet GetTheSong die Wellenform neu und lädt das Video von selbst wieder · Behoben: Ein Video, das wegen eines Aussetzers der Grafik nicht gleich lud, wurde unnötig umgewandelt und lastete den Prozessor aus. Jetzt versucht GetTheSong es zuerst ein zweites Mal\n\nEN: Windows with AMD graphics: videos are now decoded by the processor. On a test computer the graphics unit froze while playing and switching videos · Fixed: After a graphics dropout the waveform stayed empty or showed white areas, and the video stopped. GetTheSong now redraws the waveform and reloads the video by itself · Fixed: A video that did not load right away because of a graphics dropout was converted unnecessarily, putting a heavy load on the processor. GetTheSong now tries a second time first",
